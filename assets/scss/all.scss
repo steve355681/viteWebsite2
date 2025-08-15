@@ -2,6 +2,9 @@
 @import './utils/variables';
 @import "../../node_modules/bootstrap";
 
+@import "../scss/utils/utilities";
+
+@import "bootstrap/scss/utilities/api";
 
 @import './base/_based.scss';
 
@@ -10,3 +13,4 @@
 
 @import './pages/index.scss';
 @import './pages/user.scss';
+@import './pages/footer.scss';

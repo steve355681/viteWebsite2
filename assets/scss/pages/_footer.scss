@@ -1,0 +1,6 @@
+@media (max-width: 768px) {
+  .navbar-nav .nav-item {
+    flex: 0 0 33.33%; /* 每行最多三個選項 */
+    text-align: center;
+  }
+}
